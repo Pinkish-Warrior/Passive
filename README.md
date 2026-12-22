@@ -2,6 +2,19 @@
 
 A passive OSINT CLI tool for gathering publicly available information from a full name, IP address, or username.
 
+## Ethics & lawful use
+
+Built for a cybersecurity exercise on the 01Founders programme, for
+**authorised and educational use only**.
+
+- It only queries **publicly available sources**. It never logs in, and if a
+  site shows a login wall it stops and reports `requires auth` instead of
+  trying to get past it.
+- Respect privacy law, including **UK GDPR**: results about a person are
+  personal data. Respect each site's terms of service too.
+- **Never** use it to research an individual without their consent, or
+  against any target you don't have explicit permission to research.
+
 ---
 
 ## Requirements
